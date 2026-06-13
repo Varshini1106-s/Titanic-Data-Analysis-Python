@@ -36,8 +36,6 @@ Titanic Dataset from Kaggle
 - Titanic_Analysis.ipynb
 - train.csv
 - README.md
-
-## 👩‍💻 Author
-Varshini S
+ 
 
 Data Science with Python Internship – Task 2
